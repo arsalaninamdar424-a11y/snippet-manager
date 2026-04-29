@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Snippets</title>
+   <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+
+<h1>📂 Saved Snippets</h1>
+
+{% for s in snippets %}
+<div class="card">
+    <h3>{{ s.title }} ({{ s.language }})</h3>
+    <pre>{{ s.code }}</pre>
+    <a href="/delete/{{ s.id }}">❌ Delete</a>
+</div>
+{% endfor %}
+
+<a href="/">⬅ Back</a>
+
+</body>
+</html>
